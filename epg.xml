@@ -600,11 +600,6 @@
   <channel id="tm232">
     <display-name>FRANCE 24</display-name>
   </channel>
-  <programme start="20261204015500 +0000" stop="20261204022800 +0000" channel="tm1">
-    <title lang="he">קליפים ברצף</title>
-    <desc lang="he">קליפים נבחרים ברצף.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2109.jpg" />
-  </programme>
   <programme start="20261204022500 +0000" stop="20261204025600 +0000" channel="tm1">
     <title lang="he">קליפים ברצף</title>
     <desc lang="he">קליפים נבחרים ברצף.</desc>
@@ -4062,11 +4057,6 @@
     <desc lang="he">סדרה חדשה בכיכובו של החייזר האדום וגס הרוח. הפעם: כדי להבין איך פועל הגוף האנושי הפרימיטיבי, ברקוני מחליף גוף עם אדם שרירותי לגמרי, אגם רודברג. כשאביתר שובר את היד, הצוות נאלץ לחפש במאי חדש. כ' עב'.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1462828/COVER/images/1462828_1794406694672.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261204020500 +0000" stop="20261204022800 +0000" channel="tm5">
-    <title lang="he">בובספוג 4 - פרק 73</title>
-    <desc lang="he">פלנקטון מחליט לפתוח חנות מזכרות ולהפסיק לרדוף אחרי המתכון הסודי אך מר קראב לא מאמין לו. גרי נושך את סקווידוויד ולאחר שמתברר שלא קיבל חיסון כולם חושבים שמתפרצת מגיפה בביקיני בוטום. כ' עב'. מדובב.  ש.ח.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2271.JPG" />
-  </programme>
   <programme start="20261204022800 +0000" stop="20261204025000 +0000" channel="tm5">
     <title lang="he">בובספוג 11 - פרק 224</title>
     <desc lang="he">הקלרינט של סקווידוויד נגנב. הוא יוצא לחקור את המקרה עם בובספוג.  בובספוג ופטריק מטרידים את סקווידוויד והוא מחליט לשלוח אותם למשחק קשה של ''חפש את המטמון''. כ' עב'. מדובב.  ש.ח.</desc>
@@ -7267,11 +7257,6 @@
     <desc lang="he">מותק המנות התכווצו! המשימה, לבשל ארוחה שלמה בכפית. לא תאמינו מה המתמודדים הכינו! מי יבשל ביס מושלם ומי ילך הביתה? וגם: בר חושף את הסוד לניוקי עננים מושלם</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/9092/COVER/images/9092_1710684038284.png?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261204012500 +0000" stop="20261204023000 +0000" channel="tm8">
-    <title lang="he">מאסטר שף - קרב הכרובית הגדול (ש.ח.)</title>
-    <desc lang="he">קינוח מכרובית? תתכוננו למנה שלא הייתם חושבים עליה! פטיסייר כרובית. האם ההמצאה של יובל תנצח את הכרובית יין-יאנג של ארתור? וגם: קרב הכורכום! הבנטאז' המסורתי מול ההברקה העדכנית. מי ינצח? כ' עב'. ת.פ.</desc>
-    <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1395082/COVER/images/1395082_1756028151335.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204025500 +0000" channel="tm8">
     <title lang="he">תוצרת ישראל: במטבח של רן שמואלי - תפוח אדמה (ש.ח.)</title>
     <desc lang="he">השף רן שמואלי מצדיע לתוצרת הארץ - בכל פרק יזמין לארוחה במטבח המסעדה שלו חקלאי או יצרן של חומר גלם מקומי. והפעם: תפוח אדמה, ירק אותו ניתן למצוא כמעט בכל ארוחה, מטוגן, מבושל או אפוי. כ' עב'/ער'.</desc>
@@ -8264,11 +8249,6 @@
     <title lang="he">ארץ נהדרת - ארץ נהדרת (ש.ח.)</title>
     <desc lang="he">ארץ נהדרת בעונה חדשה עם איל קיציס, אלי פיניש, עלמה זק, מריאנו אידלמן, ליאת הר לב, שני כהן, יובל סמו, ערן זרחוביץ' ועוד. כ' סמ'/עב'.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1457901/COVER/images/1457901_1791464749583.png?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261204010000 +0000" stop="20261204023000 +0000" channel="tm9">
-    <title lang="he">אהבה יומיומית</title>
-    <desc lang="he">שירי אהבה ישראלים לכל יום בשבוע.</desc>
-    <icon src="https://r-scale-2c.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/1116255COVER/images/1116255COVER_1678334477814?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204040000 +0000" channel="tm9">
     <title lang="he">מועדון החמש</title>
@@ -19115,16 +19095,6 @@
     <desc lang="he">שידור ישיר: כדורגל. ספורטינג ליסבון - מאריטימו. הליגה הפורטוגלית, מחזור 13, עונת 2026/27. אחרי המפגש מול פורטו, ספורטינג רוצה 3 נק' חשובות במאבקי הצמרת.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1683.jpg" />
   </programme>
-  <programme start="20261204015600 +0000" stop="20261204023000 +0000" channel="tm27">
-    <title lang="he">שנות ה-80</title>
-    <sub-title lang="he">מי שמחבק משלם(ש.ח)</sub-title>
-    <desc lang="he">מי שמחבק - משלם: זה התחיל מחיבוק תמים ונגמר בחתונה שיצאה משליטה בפרק סיום העונה. כ' עב'.</desc>
-    <category lang="he">סדרה</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/857fa021b42c4a5f9d9936e868a9dd9c/version/0" />
-    <rating system="IL">
-      <value>14</value>
-    </rating>
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204025400 +0000" channel="tm27">
     <title lang="he">סברי מרנן 6</title>
     <sub-title lang="he">הדרך חלק א'(ש.ח)</sub-title>
@@ -21671,11 +21641,6 @@
     <title lang="he">לקט הישראלים</title>
     <desc lang="he">אורי קוואל וצוות הפאנליסטים מסכמים את היום קצת אחרת, בלי פילטרים ובלי צנזורה. כ' עב'.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1330937/COVER/images/1330937_1719693299852.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="tm29">
-    <title lang="he">בנותיה של גנגה מאי</title>
-    <desc lang="he">סדרת דרמה. גנגה מאי, אישה אשר ננטשה על ידי בעלה משום שלא ילדה לו בן, מסרבת להיכנע לציפיות החברתיות ומקדישה את עצמה לגידול שלוש בנותיה בחוזק, בחן ובחיבה בלתי מתפשרים.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2455.JPG" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="tm29">
     <title lang="he">לבי שייך רק לך</title>
@@ -33282,11 +33247,6 @@
     <title lang="he">ישיר! ברנטפורד - מנ. סיטי</title>
     <desc lang="he">שידור ישיר: כדורגל. ברנטפורד - מנצ'סטר סיטי, הליגה האנגלית, מחזור 14, עונת 2026/27. הסיטיזנס והולאנד מגיעים ללונדון לביקור אצל ברנטפורד המפתיעה. שדר: שימי ששון, פרשן: מיכאל זנדברג.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1673.jpg" />
-  </programme>
-  <programme start="20261204020600 +0000" stop="20261204022800 +0000" channel="tm43">
-    <title lang="he">בובספוג 7 - פרק 142</title>
-    <desc lang="he">בובספוג ופטריק מתקלים בשבט של כפריים שלא מוכן לתת להם ללכת. סקווידוויד לא מוכיר תודה על כך שהוא חי, אך כשהר הגעש של ביקיני בוטום מתפרץ הוא משנה את דעתו. כ' עב'.  ש.ח.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID1556.jpg" />
   </programme>
   <programme start="20261204022800 +0000" stop="20261204025100 +0000" channel="tm43">
     <title lang="he">בובספוג 6 - פרק 118</title>
@@ -46357,11 +46317,6 @@
     <title lang="he">אורות כחולים 2 - פרק 5</title>
     <desc lang="he">אנני מתעמתת עם קנינג והעבודה שלה בסכנה כתוצאה. לי מגבש את כוחו. שיין מנסה לכפר על טעויותיו. סטיבי וגרייס יוצאים שוב יחד לקריאה, עם השלכות איומות.</desc>
     <icon src="https://fykswkmjb.filerobot.com/VodAndHomeChan/VP003665495.JPG" />
-  </programme>
-  <programme start="20261204015500 +0000" stop="20261204022800 +0000" channel="tm58">
-    <title lang="he">קליפים ברצף</title>
-    <desc lang="he">קליפים נבחרים ברצף.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2109.jpg" />
   </programme>
   <programme start="20261204022500 +0000" stop="20261204025600 +0000" channel="tm58">
     <title lang="he">קליפים ברצף</title>
@@ -59842,11 +59797,6 @@
     <desc lang="he">תקופת המבחנים הגיעה וכל המשפחה חורשת. לדניאל ודימא יש שיטות להכניס חומר לראש. עמרי כותב שליפים, יאיר משנן תמרורים, סבא עמוס עוזר ליהלי עם מכות מצריים, ענת עוזרת לעמרי עם חוקי האיסלם. כ' עב'. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID2198.JPG" />
   </programme>
-  <programme start="20261204022300 +0000" stop="20261204022800 +0000" channel="tm78">
-    <title lang="he">קוקו הארנב - פרק 7</title>
-    <desc lang="he">קוקו הארנב ובר העכבר משחקים במחבואים.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2442.JPG" />
-  </programme>
   <programme start="20261204022800 +0000" stop="20261204025600 +0000" channel="tm78">
     <title lang="he">הגן הקסום - פרק 4</title>
     <desc lang="he">אופסי דייזי רוצה להסתכל בכל הפרחים היפים שבגן, אבל איגלפיגל רוצה לנסוע בנינקי נונק. כל אחד מהם פונה לדרכו, אבל כשאיגלפיגל מגלה את הפרח הכי יפה בגן, הוא אוסף את אופסי דייזי בנינקי נונק.</desc>
@@ -72317,11 +72267,6 @@
     <desc lang="he">פרק אחרון לעונה. הביולוגית ליז בונין יוצאת למסע באזור הארקטי כדי לחקור כיצד חיות הבר שורדות בסביבה המשתנה. היא בוחנת את נזקי הפלסטיק בקרב ציפורי היסעור ועוקבת אחר עדרי ביזונים.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/15143/COVER/images/15143_1779210063200.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261204015500 +0000" stop="20261204022800 +0000" channel="tm86">
-    <title lang="he">קליפים ברצף</title>
-    <desc lang="he">קליפים נבחרים ברצף.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/" />
-  </programme>
   <programme start="20261204022500 +0000" stop="20261204025600 +0000" channel="tm86">
     <title lang="he">קליפים ברצף</title>
     <desc lang="he">קליפים נבחרים ברצף.</desc>
@@ -74135,11 +74080,6 @@
     <title lang="he">מלכות הקופונים</title>
     <desc lang="he">בהשראת סיפור אמיתי. זוג עקרות בית מבצעות הונאת קופונים של 40 מיליון דולר. אף-בי-איי עוקב אחרי נתיב הדואר ומגלה נשים שהצליחו להטריף מערכת שלמה בדרך גאונית.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/54397/COVER/images/54397_1759235665637.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261204020500 +0000" stop="20261204023000 +0000" channel="tm89">
-    <title lang="he">אחים וחיות אחרות 6 - 158. חתולים וכלבים (ש.ח.)</title>
-    <desc lang="he">ילדים. 158. חתולים וכלבים.</desc>
-    <icon src="https://r-scale-61.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/1262056COVER/images/1262056COVER_1679886095311?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="tm89">
     <title lang="he">מנדלבאום בלש פרטי 2 - 31. אמנות מודרנית (ש.ח.)</title>
@@ -83148,11 +83088,6 @@
     <desc lang="he">כדורגל. מ.ס. אשדוד נגד הפועל עפולה, ליגה לאומית, מחזור 16.</desc>
     <icon src="https://r-scale-27.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/1262585COVER/images/1262585COVER_1678262575372?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261204012500 +0000" stop="20261204023000 +0000" channel="tm102">
-    <title lang="he">מאסטר שף - קרב הכרובית הגדול (ש.ח.)</title>
-    <desc lang="he">קינוח מכרובית? תתכוננו למנה שלא הייתם חושבים עליה! פטיסייר כרובית. האם ההמצאה של יובל תנצח את הכרובית יין-יאנג של ארתור? וגם: קרב הכורכום! הבנטאז' המסורתי מול ההברקה העדכנית. מי ינצח? כ' עב'. ת.פ.</desc>
-    <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1395082/COVER/images/1395082_1756028151335.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204025500 +0000" channel="tm102">
     <title lang="he">תוצרת ישראל: במטבח של רן שמואלי - תפוח אדמה (ש.ח.)</title>
     <desc lang="he">השף רן שמואלי מצדיע לתוצרת הארץ - בכל פרק יזמין לארוחה במטבח המסעדה שלו חקלאי או יצרן של חומר גלם מקומי. והפעם: תפוח אדמה, ירק אותו ניתן למצוא כמעט בכל ארוחה, מטוגן, מבושל או אפוי. כ' עב'/ער'.</desc>
@@ -90033,11 +89968,6 @@
     <desc lang="he">סוכן צללים מזדקן חושף תוכנית סודית של הממשל שפוגעת באזרחים. הוא מגייס את עזרתה של עיתונאית, אך שהעבר וההווה שלו מתנגשים, משפחתו נחשפת לסכנה.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/53319/COVER/images/53319_1761226463303.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261204004300 +0000" stop="20261204022619 +0000" channel="tm113">
-    <title lang="he">הנוער</title>
-    <desc lang="he">יקי ושאול, שני אחים שחולקים קשר עמוק, לא יכולים כבר לראות את משפחתם מתפרקת. הם לוקחים את גורלם לידיהם והופכים מנערים לגברים.</desc>
-    <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/4812/COVER/images/4812_1761823187753.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261204022619 +0000" stop="20261204042933 +0000" channel="tm113">
     <title lang="he">קזבלן</title>
     <desc lang="he">קזבלן, צעיר שמנהיג חבורה המשליטה טרור על השכונה, מאוהב ברחל, אך הוריה לא מאשרים להם להיפגש. במקביל, יאנוש, מאוהב גם הוא ברחל.</desc>
@@ -93095,11 +93025,6 @@
     <title lang="he">משחק המתנקשים (באטיסטה)</title>
     <desc lang="he">אקשן קומי ומותח. כשרוצח שכיר מאובחן במחלה סופנית, הוא מחליט להזמין חיסול לעצמו. אבל כשהמתנקשים שהוא שכר מנסים לפגוע גם באקסית, הוא נאלץ להדוף אותם. עם: דייב בטיסטה, בן קינגסלי. במאי: ג'יי ג'יי פרי. ארה"ב, 2024.</desc>
     <icon src="https://fykswkmjb.filerobot.com/VodAndHomeChan/VP004633501.JPG" />
-  </programme>
-  <programme start="20261204012100 +0000" stop="20261204022800 +0000" channel="tm117">
-    <title lang="he">תעשו את זה! אוסטרליה - פרק 7</title>
-    <desc lang="he">היום היוצרים מכינים כלי נגינה ומשחקים מקוריים ויצירתיים, אך מי מהם ישאר ומי מהם ילך הביתה? ש.ח.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2046.jpg" />
   </programme>
   <programme start="20261204022800 +0000" stop="20261204031200 +0000" channel="tm117">
     <title lang="he">תעשו את זה! אוסטרליה - פרק 8</title>
@@ -104230,13 +104155,6 @@
     <desc lang="he">ג'יהאן מנסה להגן על זכויותיו של אחיו מטין בחברה. נוסרט זועם על עצירת העברת המניות. מוקאדר מטיחה האשמות קשות בסינם. סינם ומינה רואות את מליח ברחוב אך הוא מתעלם מהן. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID2224.JPG" />
   </programme>
-  <programme start="20261204015600 +0000" stop="20261204022700 +0000" channel="tm134">
-    <title lang="he">קליפ טיים 2</title>
-    <sub-title lang="he">טיפות(ש.ח)</sub-title>
-    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
-    <category lang="he">תרבות בידור ומוסיקה</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/cd3645cb44e642cbb1422da5cd587232/version/0" />
-  </programme>
   <programme start="20261204022700 +0000" stop="20261204025800 +0000" channel="tm134">
     <title lang="he">קליפ טיים 2</title>
     <sub-title lang="he">דבר אליי בפרחים(ש.ח)</sub-title>
@@ -105250,11 +105168,6 @@
     <title lang="he">ישיר! ס. ליסבון - מאריטימו</title>
     <desc lang="he">שידור ישיר: כדורגל. ספורטינג ליסבון - מאריטימו. הליגה הפורטוגלית, מחזור 13, עונת 2026/27. אחרי המפגש מול פורטו, ספורטינג רוצה 3 נק' חשובות במאבקי הצמרת.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1683.jpg" />
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="tm136">
-    <title lang="he">תכל'ס</title>
-    <desc lang="he">חכמאת גרא עם כל הסיפורים הפוליטיים של השבוע , מגזין בערבית (כת' עב').</desc>
-    <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1010432/COVER/images/1010432_1713095558447.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="tm136">
     <title lang="he">ועדת מעקב (ש.ח.)</title>
@@ -107345,11 +107258,6 @@
   <programme start="20261206214300 +0000" stop="20261206233400 +0000" channel="tm140">
     <title lang="he">The Door</title>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI80871.jpg" />
-  </programme>
-  <programme start="20261204012500 +0000" stop="20261204023000 +0000" channel="tm141">
-    <title lang="he">מאסטר שף - קרב הכרובית הגדול (ש.ח.)</title>
-    <desc lang="he">קינוח מכרובית? תתכוננו למנה שלא הייתם חושבים עליה! פטיסייר כרובית. האם ההמצאה של יובל תנצח את הכרובית יין-יאנג של ארתור? וגם: קרב הכורכום! הבנטאז' המסורתי מול ההברקה העדכנית. מי ינצח? כ' עב'. ת.פ.</desc>
-    <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1395082/COVER/images/1395082_1756028280088.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204025500 +0000" channel="tm141">
     <title lang="he">תוצרת ישראל: במטבח של רן שמואלי - תפוח אדמה (ש.ח.)</title>
@@ -118347,11 +118255,6 @@
     <title lang="he">שביל הזהב - מרדף החלומות - פרק 1</title>
     <desc lang="he">העונה מתחילה בארץ הבסקים עם רמי בונה שמכוון לשמור על מעמדו כאלוף ומנואל מריאס שרודף אחרי חלום של שבע שנים, מחזירים את היריבות מהעונה שעברה לשבילים המאתגרים של זגמה.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1346161/COVER/images/1346161_1727696692047.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261204014100 +0000" stop="20261204022800 +0000" channel="tm160">
-    <title lang="he">סרינה - מלכה בזירה - 1. להגיח מבין הצללים</title>
-    <desc lang="he">הפרק הראשון עוסק מההתחלה הצנועה בשכונת העוני קומפטון ועד לזכייה בתואר הגראנד סלאם הראשון שלה שבו היא נאלצה לצאת מהצל של אחותה הגדולה ונוס.</desc>
-    <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1346076/COVER/images/1346076_1727607047511.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261204022800 +0000" stop="20261204025200 +0000" channel="tm160">
     <title lang="he">הילדים הרעים של הספורט - אומניות לחימה</title>
@@ -137687,11 +137590,6 @@
     <desc lang="he">הנדר 4 כ' עב'.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1430617/COVER/images/1430617_1776684248879.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261204013900 +0000" stop="20261204022900 +0000" channel="tm193">
-    <title lang="he">קליפים ברצף (ש.ח.)</title>
-    <desc lang="he">קליפים ברצף.</desc>
-    <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1107095/COVER/images/1107095_1734012110837.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261204022900 +0000" stop="20261204035000 +0000" channel="tm193">
     <title lang="he">קליפים ברצף (ש.ח.)</title>
     <desc lang="he">קליפים ברצף.</desc>
@@ -142705,16 +142603,6 @@
     <desc lang="he">חסמין ורמיחיו מתעמתים בכנסייה ורמיחיו מנצל את זה לטובתו. רומרו מפציר בסנטיאגו לעזוב את החווה לפני שייחשף. קליקסטו פועל מאחורי גבו של חבייר. כ' עב'. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID2430.JPG" />
   </programme>
-  <programme start="20261204014700 +0000" stop="20261204023000 +0000" channel="tm198">
-    <title lang="he">עמק הפרא 3</title>
-    <sub-title lang="he">פרק 342(ש.ח)</sub-title>
-    <desc lang="he">אדריאנה מנסה לשפר את הקשר בין ויקטוריה למרסדס לקראת חתונתה ומגייסת את רפאל לעזרתה. מטילדה חשה סימפתיה כלפי גספר המנוח. בראוליו מציג דרישה כלכלית לחוסה לואיס. פרנסיסקו מחזר אחרי פפה. כ' עב'.</desc>
-    <category lang="he">סדרה</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/d1663078b03240598584c62912921909/version/0" />
-    <rating system="IL">
-      <value>14</value>
-    </rating>
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204031000 +0000" channel="tm198">
     <title lang="he">שש אחיות</title>
     <sub-title lang="he">פרק 479(ש.ח)</sub-title>
@@ -143649,16 +143537,6 @@
     <title lang="he">עמק הפרא 3 - פרק 345</title>
     <desc lang="he">ויקטוריה מבקשת מאדריאנה לשכנע את רפאל לקבל את תואר הדוכס. חוסה לואיס מזהיר את לואיסה מפני כל קשר עם אלחו. פרנסיסקו מתוודה בפני מרטין על רגשותיו לפפה. מרסדס מבקשת ממטילדה את המכתבים של גספר. כ' עב'. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID2412.JPG" />
-  </programme>
-  <programme start="20261204011900 +0000" stop="20261204022600 +0000" channel="tm199">
-    <title lang="he">נזאר</title>
-    <sub-title lang="he">פרק 40(ש.ח)</sub-title>
-    <desc lang="he">חליל וסורייה נערכים לשובה של פינאר. ג'באר מתכנן להכריז על יורשו. אג'ה מבקשת מעלי להביא ילד לעולם.</desc>
-    <category lang="he">סדרה</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/89c7901b8bdd4c0aa05873f088bf6740/version/0" />
-    <rating system="IL">
-      <value>14</value>
-    </rating>
   </programme>
   <programme start="20261204022600 +0000" stop="20261204032400 +0000" channel="tm199">
     <title lang="he">חדש! כבודו: יוון</title>
@@ -147831,11 +147709,6 @@
     <title lang="he">צעירים חסרי מנוח - פרק 12794 (ש.ח.)</title>
     <desc lang="he">אשלי מחליטה לטוס לפריז כדי לגלות מה באמת קרה בירח הדבש שלה עם טאקר אחת ולתמיד. טאקר פונה שוב לאודרה ומתוודה על רגשותיו כלפיה. דיאן מבהירה לניקי שאין לה בעיה עם זה שג'ק תומך בה בתקופה כה קשה.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1431741/COVER/images/1431741_1777842736216.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261204020500 +0000" stop="20261204022800 +0000" channel="tm204">
-    <title lang="he">בובספוג 4 - פרק 73</title>
-    <desc lang="he">פלנקטון מחליט לפתוח חנות מזכרות ולהפסיק לרדוף אחרי המתכון הסודי אך מר קראב לא מאמין לו. גרי נושך את סקווידוויד ולאחר שמתברר שלא קיבל חיסון כולם חושבים שמתפרצת מגיפה בביקיני בוטום. כ' עב'. מדובב.  ש.ח.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2325.JPG" />
   </programme>
   <programme start="20261204022800 +0000" stop="20261204025000 +0000" channel="tm204">
     <title lang="he">בובספוג 11 - פרק 224</title>
@@ -152231,11 +152104,6 @@
     <title lang="he">לילה טוב עם נתי - 6. המשפחה שלי (ש.ח.)</title>
     <desc lang="he">נתי מספרת לבובי ולילדים בכל ערב סיפור חדש ומרתק לפני השינה ומזכירה לכולנו שלא משנה הגודל או הרכב המשפחה, כל משפחה היא טובה - מה שהכי חשוב במשפחה זו האהבה.</desc>
     <icon src="https://r-scale-21.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/1092203COVER/images/1092203COVER_1678262698333?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261204021600 +0000" stop="20261204022700 +0000" channel="tm206">
-    <title lang="he">בוב הבנאי 20 - 34. עמידת כף</title>
-    <desc lang="he">אנימציה. 34. עמידת כף: בוב והצוות בונים מסלול כושר וסקופ גורם להרס כשהוא מנסה לבצע עמידת יעה.</desc>
-    <icon src="https://r-scale-cb.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/910016COVER/images/910016COVER_1681823195083?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261204022700 +0000" stop="20261204023900 +0000" channel="tm206">
     <title lang="he">בוב הבנאי 20 - 35. אבודים במחנה</title>
@@ -161989,11 +161857,6 @@
     <desc lang="he">ילדים. פרק 21.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1379999/COVER/images/1379999_1747573233401.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="tm210">
-    <title lang="he">מלילה ליום</title>
-    <desc lang="he">חלום באמצע היום; פנס הקסם; כדורון; פרחים.</desc>
-    <icon src="https://r-scale-da.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/923046COVER/images/923046COVER_1678262613381?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="tm210">
     <title lang="he">מלילה ליום</title>
     <desc lang="he">שירים ראשונים; שמיים; חלומות.</desc>
@@ -165993,13 +165856,6 @@
     <title lang="he">המכשפים מווייברלי פלייס עונה 2 - פרק 37</title>
     <desc lang="he">יו לא ענק-אלכס מנסה לעזור ליו נורמוס לאתר את הוריו הביולוגיים אחרי שהוא מגלה שהוא מאומץ ובורח מהבית. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI53542.JPG" />
-  </programme>
-  <programme start="20261204020200 +0000" stop="20261204022600 +0000" channel="tm212">
-    <title lang="he">גורים וחברים 3</title>
-    <sub-title lang="he">17. מחליפים מזוודות(ש.ח)</sub-title>
-    <desc lang="he">מחליפים מזוודות-הגורים יוצאים לאתר את המזוודה של בוב שנלקחה בטעות בנמל התעופה.פעמון בשביל בוב-בוב לא מוצא את הפעמון שלו מימי התיכון. הגורים יוצאים להשיג לבוב פעמון חדש בעזרתה של פרה מפוחדת משוויץ.</desc>
-    <category lang="he">ילדים</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/0828e62f8a8b468ba68f98d5c774f3d6/version/0" />
   </programme>
   <programme start="20261204022600 +0000" stop="20261204023600 +0000" channel="tm212">
     <title lang="he">בלואי</title>
@@ -174992,11 +174848,6 @@
     <desc lang="he">תקופת המבחנים הגיעה וכל המשפחה חורשת. לדניאל ודימא יש שיטות להכניס חומר לראש. עמרי כותב שליפים, יאיר משנן תמרורים, סבא עמוס עוזר ליהלי עם מכות מצריים, ענת עוזרת לעמרי עם חוקי האיסלם. כ' עב'. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID2178.JPG" />
   </programme>
-  <programme start="20261204021500 +0000" stop="20261204023000 +0000" channel="tm216">
-    <title lang="he">שרגא בישגדא - סשה ארגוב (ש.ח.)</title>
-    <desc lang="he">מציינים 101 שנים להולדתו של סשה ארגוב שהיה מלחין ישראלי ידוע. שרגא ולהקתו מוזמנים לשיר את השיר 'יוסי ילד שלי מוצלח'. עליזה טוענת שסשה ארגוב לא היה מאשר את שירתו ושרגא אומר שיתכונן היטב להופעה. כ' עב.</desc>
-    <icon src="https://r-scale-e4.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/853196COVER/images/853196COVER_1680073589225?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204025500 +0000" channel="tm216">
     <title lang="he">שקשוקה עונה 2 - 15. מלכת הדרמה (ש.ח.)</title>
     <desc lang="he">בחזרות לטקס שבועות, עומאר מתבלבל בכניסה לבמה, קשת מקשה בשאלות על הדמות שהיא משחקת, ואילנה, חיים וצופית לא מפסיקים להתווכח. תכלת מחליטה לקחת את העניינים לידיים ולהפוך את אילנה לבמאית קשוחה יותר.כ' עב'.</desc>
@@ -179212,10 +179063,6 @@
     <desc lang="he">הכל גדול בטקסס. אפילו עבודתם של פקחי שמורות הטבע המגנים על חיות הבר ועל יותר מ- 27 מליון תושבי המדינה. הצטרפו לחקירות המסעירות של כוח האליטה ששומר על כל היצורים החיים.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1607.jpg" />
   </programme>
-  <programme start="20261204002500 +0000" stop="20261204023000 +0000" channel="tm219">
-    <title lang="he">Haseena Parkar</title>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SI51980.JPG" />
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204045000 +0000" channel="tm219">
     <title lang="he">Machine</title>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI18395.JPG" />
@@ -179569,10 +179416,6 @@
     <title lang="he">מניקרניקה: מלכת ג'האנסי</title>
     <desc lang="he">פעולה. סיפורה של ראני לקשמי באי, מלכת ג'האנסי האמיצה, שהובילה את המרד נגד השלטון הבריטי במהלך המרד ההודי של 1857. עם: קאנגנה ראנאווט, אנקיטה לוקאנדה, בימוי: קאנגנה ראנאווט, קריש ג'גארלמודי (הודו 2019) ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1339.JPG" />
-  </programme>
-  <programme start="20261204002500 +0000" stop="20261204023000 +0000" channel="tm220">
-    <title lang="he">Haseena Parkar</title>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SI51980.JPG" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204045000 +0000" channel="tm220">
     <title lang="he">Machine</title>
@@ -179928,10 +179771,6 @@
     <desc lang="he">פעולה. סיפורה של ראני לקשמי באי, מלכת ג'האנסי האמיצה, שהובילה את המרד נגד השלטון הבריטי במהלך המרד ההודי של 1857. עם: קאנגנה ראנאווט, אנקיטה לוקאנדה, בימוי: קאנגנה ראנאווט, קריש ג'גארלמודי (הודו 2019) ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1339.JPG" />
   </programme>
-  <programme start="20261204002500 +0000" stop="20261204023000 +0000" channel="tm221">
-    <title lang="he">Haseena Parkar</title>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SI51980.JPG" />
-  </programme>
   <programme start="20261204023000 +0000" stop="20261204045000 +0000" channel="tm221">
     <title lang="he">Machine</title>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI18395.JPG" />
@@ -180285,11 +180124,6 @@
     <title lang="he">מניקרניקה: מלכת ג'האנסי</title>
     <desc lang="he">פעולה. סיפורה של ראני לקשמי באי, מלכת ג'האנסי האמיצה, שהובילה את המרד נגד השלטון הבריטי במהלך המרד ההודי של 1857. עם: קאנגנה ראנאווט, אנקיטה לוקאנדה, בימוי: קאנגנה ראנאווט, קריש ג'גארלמודי (הודו 2019) ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1339.JPG" />
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="tm222">
-    <title lang="he">אהבה אחת, שתי אחיות - פרק 453</title>
-    <desc lang="he">מאנג'רי מתרגזת ומאשימה את אקשארה במצבו של אבהימניו. אבהינאב מגן עליה. ש.ח.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID1164.JPG" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="tm222">
     <title lang="he">אהבה אחת, שתי אחיות - פרק 454</title>
@@ -185137,11 +184971,6 @@
   <programme start="20261205183000 +0000" stop="20261206063000 +0000" channel="tm228">
     <title>ABCNL Prime With Linsey Davis</title>
     <desc>Providing prime-time context and analysis of the day's top stories, as well as in-depth reporting and storytelling from around the country and the globe. News</desc>
-  </programme>
-  <programme start="20261204020000 +0000" stop="20261204023000 +0000" channel="tm229">
-    <title lang="he">מהדורת החדשות של Sky</title>
-    <desc lang="he">תכנית המסכמת את האירועים הגדולים של היום שעבר, מכאן ומרחבי העולם, כולל חדשות הספורט ועדכוני מזג אוויר.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID2152.jpg" />
   </programme>
   <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="tm229">
     <title lang="he">מהדורת החדשות של Sky</title>
