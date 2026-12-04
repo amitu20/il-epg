@@ -2,6 +2,26 @@
 
 XMLTV guide (לוח שידורים) for an Israeli IPTV channel list, rebuilt every 4 hours by GitHub Actions.
 
+## Reliable local updates
+
+FreeTV returns HTTP 403 from GitHub runners. The Mac LaunchAgent
+`com.amituziel.il-epg` runs `scheduled_update.py` hourly, building when the last
+successful local update is at least four hours old. Failed updates retry on
+the next hourly run. It uses a temporary clone, a process lock, bounded
+timeouts and normal pushes; it never resets the working checkout or force-pushes.
+Logs: `~/Library/Logs/il-epg.log`. State: `~/Library/Application Support/il-epg/`.
+
+The Mac must be awake, online and logged in for this user LaunchAgent to run.
+GitHub remains a fallback but cannot replenish FreeTV-only schedules. For
+operation independent of the Mac, an always-on Israeli host is still required.
+
+`python3 check_health.py` checks generation freshness and actual XML programme
+expiry, requiring at least 185 channels with data beyond 24 hours. GitHub runs
+this after publishing useful fallback data, marking a degraded run failed.
+This exposes degradation; it does not supply unavailable programmes. Local
+builds additionally require FreeTV before publication. TiviMate refresh is set
+to four hours with update-on-start enabled.
+
 Guide URL (use this in TiviMate / the Xiaomi box):
 
     https://raw.githubusercontent.com/amitu20/il-epg/main/epg.xml.gz

@@ -27,3 +27,5 @@ jobs:
           git commit -m "Update EPG"
           git pull --rebase -X theirs origin main || true
           git push
+      - name: Check future guide coverage
+        run: python3 check_health.py
