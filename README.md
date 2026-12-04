@@ -4,6 +4,9 @@ XMLTV guide (לוח שידורים) for an Israeli IPTV channel list, rebuilt ev
 
 ## Reliable local updates
 
+See [the December 4 maintenance report](MAINTENANCE-2026-12-04.md) for applied
+changes, device verification, remaining gaps and GitHub-only hosting options.
+
 FreeTV returns HTTP 403 from GitHub runners. The Mac LaunchAgent
 `com.amituziel.il-epg` runs `scheduled_update.py` hourly, building when the last
 successful local update is at least four hours old. Failed updates retry on
