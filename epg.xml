@@ -23171,11 +23171,6 @@
     <desc lang="he">From death-defying bomb drops to dogfighting with Nazi pilots, we take a remarkable look at how the courageous team of the Mighty Eighth Airforce seismically shifted allied fortunes during WWII.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI50176.JPG" />
   </programme>
-  <programme start="20261217012500 +0000" stop="20261217031000 +0000" channel="tm26">
-    <title lang="he">קאדיס - ספורטינג חיחון</title>
-    <desc lang="he">שידור חוזר: כדוריגל. קאדיס - ספורטינג חיחון, הגביע הספרדי, עונת 2026/27. מאבק על טהרת ליגת המשנה על הכרטיס לשמינית הגמר. שדר: אורי לוי, פרשן: מיכאל זנדברג.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID1683.jpg" />
-  </programme>
   <programme start="20261217031000 +0000" stop="20261217040000 +0000" channel="tm26">
     <title lang="he">מדברים פנטזי</title>
     <desc lang="he">שידור חוזר: פודקאסט הפנטזי של ספורט 1. שחר איוואן, מיכאל זנדברג ועומר אפל עם כל העדכונים החשובים בעולם הפנטזי, החילופים הנכונים וההרכבים המדויקים לקראת עוד חץ ירוק.</desc>
@@ -23675,13 +23670,6 @@
     <title lang="he">מ. חיפה - מ. ת''א</title>
     <desc lang="he">שידור חוזר: כדורגל. מכבי חיפה - מכבי תל אביב, ליגת ווינר, מחזור 15, עונת 2026/27. הירוקים ינסו להשיג ניצחון שלישי ברציפות ופוגשים את היריבה המושבעת שעדיין לא הפסידה העונה.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1683.jpg" />
-  </programme>
-  <programme start="20261217024800 +0000" stop="20261217031300 +0000" channel="tm27">
-    <title lang="he">סברי מרנן 7</title>
-    <sub-title lang="he">טיפול זוגי(ש.ח)</sub-title>
-    <desc lang="he">סילבן ורחל נפגשים בספא מפנק עם ריקי ופנחס, ומסבירים להם איך קרה שמירב ואהרון שבו לביתם. אז מה בדיוק התרחש שם? כ' עב'.</desc>
-    <category lang="he">סדרה</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/141a77866cb641e0851f00b7dd5d9bdc/version/0" />
   </programme>
   <programme start="20261217031300 +0000" stop="20261217033600 +0000" channel="tm27">
     <title lang="he">סברי מרנן 7</title>
@@ -31751,11 +31739,6 @@
     <title lang="he">ג'ורדי שור - פרק 1</title>
     <desc lang="he">ריאליטי. פרק 1: 8 צעירים בליינים מניוקאסל שבאנגליה מגיעים לבית בילויים שבו יבלו קיץ פרוע במיוחד של מסיבות, שתייה, סקס, מריבות וגם קצת עבודה. ביום הראשון בבית, המתחים כבר עולים והחגיגות כבר בשיאן. כ עב החל מיום ה- 31.12.2</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID2486.JPG" />
-  </programme>
-  <programme start="20261217012500 +0000" stop="20261217031000 +0000" channel="tm35">
-    <title lang="he">קאדיס - ספורטינג חיחון</title>
-    <desc lang="he">שידור חוזר: כדוריגל. קאדיס - ספורטינג חיחון, הגביע הספרדי, עונת 2026/27. מאבק על טהרת ליגת המשנה על הכרטיס לשמינית הגמר. שדר: אורי לוי, פרשן: מיכאל זנדברג.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID1683.jpg" />
   </programme>
   <programme start="20261217031000 +0000" stop="20261217040000 +0000" channel="tm35">
     <title lang="he">מדברים פנטזי</title>
@@ -40177,11 +40160,6 @@
     <title lang="he">ישיר! צ'לסי - אסטון וילה</title>
     <desc lang="he">שידור ישיר: כדורגל. צ'לסי - אסטון וילה, הליגה האנגלית, מחזור 16, עונת 2026/27. החבורה של צ'אבי אלונסו רוצה טופ 4 ופוגשת את וילה וניקולס ג'קסון שמגיעים אחרי שישייה. שדר: שרון ניסים, פרשן: אבי נמני.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SID1673.jpg" />
-  </programme>
-  <programme start="20261217024800 +0000" stop="20261217031000 +0000" channel="tm43">
-    <title lang="he">בובספוג 5 - פרק 93</title>
-    <desc lang="he">בובספוג מנסה להישאר נקי לכבוד יום הצילום בבית הספר. פטריק אכל קציצות ואין לו כסף לשלם עליהן. מר קראב מעביד אותו. בן הדוד של בובספוג השתחרר מהכלא ומאיים על משפחתו. כ' עב'.  ש.ח.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SI18711.JPG" />
   </programme>
   <programme start="20261217031000 +0000" stop="20261217033300 +0000" channel="tm43">
     <title lang="he">בובספוג 5 - פרק 94</title>
@@ -66542,11 +66520,6 @@
     <desc lang="he">תכשיטים יקרים נגנבים בארמון הויטי טויטי והבנות צריכות למצוא את הגנב ולשמור על מחבט הקריקט רב הערך. סם מחליפה מקום עם הכלב של ג'רי. כ' עב'.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1356897/COVER/images/1356897_1734427714277.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261217012500 +0000" stop="20261217031000 +0000" channel="tm75">
-    <title lang="he">קאדיס - ספורטינג חיחון</title>
-    <desc lang="he">שידור חוזר: כדוריגל. קאדיס - ספורטינג חיחון, הגביע הספרדי, עונת 2026/27. מאבק על טהרת ליגת המשנה על הכרטיס לשמינית הגמר. שדר: אורי לוי, פרשן: מיכאל זנדברג.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID1683.jpg" />
-  </programme>
   <programme start="20261217031000 +0000" stop="20261217040000 +0000" channel="tm75">
     <title lang="he">מדברים פנטזי</title>
     <desc lang="he">שידור חוזר: פודקאסט הפנטזי של ספורט 1. שחר איוואן, מיכאל זנדברג ועומר אפל עם כל העדכונים החשובים בעולם הפנטזי, החילופים הנכונים וההרכבים המדויקים לקראת עוד חץ ירוק.</desc>
@@ -70511,11 +70484,6 @@
     <title lang="he">כאן גרים בכיף 2 - שיפוץ</title>
     <desc lang="he">ענת נוסעת לחו''ל ויאיר מזמין שיפוצניק לתקן דליפה קטנה באמבטיה. אבל השיפוצניק גורר אותו  לרמונט כללי. הבית הופך לאתר בנייה, הבנים מוזנחים, ורק יהלי דואג לתנאים הסוציילים  של העובדים הסינים. כ' עב'. ש.ח</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI26759.JPG" />
-  </programme>
-  <programme start="20261217030600 +0000" stop="20261217031100 +0000" channel="tm78">
-    <title lang="he">תנועה וצליל - פרק 6</title>
-    <desc lang="he">ילדים. 6. שיווי משקל.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SI76343.JPG" />
   </programme>
   <programme start="20261217031100 +0000" stop="20261217031700 +0000" channel="tm78">
     <title lang="he">מגלים צלילים עם לולי - פרק 14</title>
@@ -81353,11 +81321,6 @@
     <desc lang="he">שידורי לוויין EBC (הטלוויזיה האתיופית) בשפה האמהרית. תכניות בידור וילדים.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI73392.jpg" />
   </programme>
-  <programme start="20261217030500 +0000" stop="20261217031100 +0000" channel="tm83">
-    <title lang="he">הרפתקאות אוסקר הקטן- הופל'ה</title>
-    <desc lang="he">ADVENTURES OF LITTLE PENGUIN, THE</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SI70838.JPG" />
-  </programme>
   <programme start="20261217031100 +0000" stop="20261217031800 +0000" channel="tm83">
     <title lang="he">לוקאס העכביש- הופל'ה</title>
     <desc lang="he">LUCAS THE SPIDER (40-78)</desc>
@@ -88097,11 +88060,6 @@
     <desc lang="he">המחזה המצליח של ענת גוב מגיע למסך הקולנוע. כוכבת מפורסמת שירדה מגדולתה מגיעה לאנגליה בתקווה להחיות את הקריירה ומוצאת את עצמה בבית חולים לאחר אבחון פתאומי.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/42582/COVER/images/42582_1765256544202.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261217030000 +0000" stop="20261217031000 +0000" channel="tm89">
-    <title lang="he">מבצע קיפוד - 10. סוד (ש.ח.)</title>
-    <desc lang="he">דרמה. 10. סוד: שוש וגבעון מודאגים מהנזק הכלכלי שגרמה התקלה בחשמל. שחר הבת רבה עם אלה ועם אודי ומצטרפת לשחר הבן ולדולב בחיפושים אחר ברונו. דולב והשחרים חושדים שמישהו מחבל בכוונה בביה"ח. כ' עב.</desc>
-    <icon src="https://r-scale-1a.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/560397COVER/images/560397COVER_1679972460354?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261217031000 +0000" stop="20261217033500 +0000" channel="tm89">
     <title lang="he">סופרבוק - 5. יוסף וחלומו של פרעה (ש.ח.)</title>
     <desc lang="he">כפיר הכין תוכנית להשגת מקומות למשחק הגדול. הוא לא תכנן מה יעשה אם הכול ישתבש! סופרבוק לוקח את כפיר, נוי וגיזמו לפגוש את יוסף. יוסף חווה עליות וירידות: היה בן אהוב שהפך לעבד, אסיר שהפך לשליט במצרים.</desc>
@@ -92945,16 +92903,6 @@
     <title lang="he">אהבה יפה - פרק 132</title>
     <desc lang="he">ראם מצליח להמציא תירוץ להיעלמות הצמיד. חבריו של ראם מציעים לעזור לו להוציא את ודיקה מביתו. פרייה מוצאת דרך להראות לראם שהיא יודעת שהוא שיקר לה. כ' עב'. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI91743.jpg" />
-  </programme>
-  <programme start="20261217022300 +0000" stop="20261217031200 +0000" channel="tm91">
-    <title lang="he">משחק הגורל</title>
-    <sub-title lang="he">פרק 75(ש.ח)</sub-title>
-    <desc lang="he">ג'מאל ואואור מדברים וג'מאל מגלה את האמת לגבי הלין. ומראל חושפת בפני זוהל את מה ששמעה. מאהיר, אסייה וילדיה מתכוננים למעבר לבית החדש. כ' עב'.</desc>
-    <category lang="he">סדרה</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/75fdc4386c0945d4b188224faa5d8728/version/0" />
-    <rating system="IL">
-      <value>14</value>
-    </rating>
   </programme>
   <programme start="20261217031200 +0000" stop="20261217040000 +0000" channel="tm91">
     <title lang="he">הזמן שחולף</title>
@@ -125633,11 +125581,6 @@
     <desc lang="he">תוכניותיה של טריש להשבחה זולה בדרום-מערב סידני יורדות לטמיון כשהיא מתמודדת עם עבודות עשה זאת בעצמך רשלניות. אמילי ואזה משביחים נכס נוסף, אך מתברר שהוא גורם ליותר צרות מהצפוי. כ' עב'. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI79058.JPG" />
   </programme>
-  <programme start="20261217012500 +0000" stop="20261217031000 +0000" channel="tm135">
-    <title lang="he">קאדיס - ספורטינג חיחון</title>
-    <desc lang="he">שידור חוזר: כדוריגל. קאדיס - ספורטינג חיחון, הגביע הספרדי, עונת 2026/27. מאבק על טהרת ליגת המשנה על הכרטיס לשמינית הגמר. שדר: אורי לוי, פרשן: מיכאל זנדברג.</desc>
-    <icon src="https://fykswkmjb.filerobot.com/extch/SID1683.jpg" />
-  </programme>
   <programme start="20261217031000 +0000" stop="20261217040000 +0000" channel="tm135">
     <title lang="he">מדברים פנטזי</title>
     <desc lang="he">שידור חוזר: פודקאסט הפנטזי של ספורט 1. שחר איוואן, מיכאל זנדברג ועומר אפל עם כל העדכונים החשובים בעולם הפנטזי, החילופים הנכונים וההרכבים המדויקים לקראת עוד חץ ירוק.</desc>
@@ -157589,14 +157532,6 @@
     <desc lang="he">נער הסובל מתסמונת דאון חולם להפוך למתאבק מקצועי. הוא פוגש בעבריין נמלט ויחד הם נמלטים מהחוק ויוצאים להרפתקה שתשנה את חייהם.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/7314/COVER/images/7314_1759233708555.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
-  <programme start="20261217014200 +0000" stop="20261217031100 +0000" channel="tm186">
-    <title lang="he">יהיה טוב</title>
-    <desc lang="he">לאחר מותה הפתאומי של פאט, אנג'י נאלצת להתמודד עם אובדן אהובתה ועם קרב משפטי מול משפחתה של פאט על ביתן המשותף. דרמה מרגשת על אהבה, אובדן וחוסר שוויון.</desc>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/3853337601b44861b8cc2d987fd0b483/version/0" />
-    <rating system="IL">
-      <value>8</value>
-    </rating>
-  </programme>
   <programme start="20261217031100 +0000" stop="20261217044800 +0000" channel="tm186">
     <title lang="he">אני, דניאל בלייק</title>
     <desc lang="he">דניאל בלייק, נגר בן 59 שאינו יכול לעבוד, וקייטי, אם חד־הורית המנסה להתחיל מחדש, נפגשים במשרד הרווחה ויוצאים למאבק מתיש למען זכויותיהם. בין השניים נרקם קשר אנושי, חם ומלא תקווה.</desc>
@@ -158269,14 +158204,6 @@
       <value>14</value>
     </rating>
   </programme>
-  <programme start="20261217013700 +0000" stop="20261217031000 +0000" channel="tm188">
-    <title lang="he">מחסל מקצועי</title>
-    <desc lang="he">בנו של שוטר שנהרג במילוי תפקידו מצטרף למשטרה, רק כדי להסתכסך עם שותפו של אביו, וחבורת שוטרים מושחתים.</desc>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/eeb67c0e117d4d2f9997e7ef1f5d2f3f/version/0" />
-    <rating system="IL">
-      <value>18</value>
-    </rating>
-  </programme>
   <programme start="20261217031000 +0000" stop="20261217044100 +0000" channel="tm188">
     <title lang="he">נראתה לאחרונה בחיים</title>
     <desc lang="he">וויל ספאן, מסיע את אישתו איתה הוא בתחילת הליך גרושים לבית הוריה. בעצירת תדלוק בתחנת דלק האישה נעלמת באופן מסתורי וללא עקבות. לאחר ניסיונות כושלים להיעזר במשטרה ובמשפחתה, וויל מבין שעליו לקחת את החוק לידיים ולעשות הכל על מנת למצוא את אישתו במירוץ נגד הזמן.</desc>
@@ -158620,11 +158547,6 @@
     <rating system="IL">
       <value>14</value>
     </rating>
-  </programme>
-  <programme start="20261217015200 +0000" stop="20261217031400 +0000" channel="tm189">
-    <title lang="he">להציל את דינו - חבר מעולם אחר - מדובב</title>
-    <desc lang="he">כריס מקבל תיבה מסתורית עם ביצת דינוזאור, שמתוכה בוקע דינוזאור קטן. יחד עם חבריו, הוא מנסה להסתיר אותו, אך כשמדען מרושע חוטף אותו, הם יוצאים למבצע הצלה מלא הרפתקאות ומתח.</desc>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/ca6a643aa110472eb75c3b3bbdba32d7/version/0" />
   </programme>
   <programme start="20261217031400 +0000" stop="20261217042700 +0000" channel="tm189">
     <title lang="he">הערפד הראשון שלי</title>
@@ -162798,11 +162720,6 @@
     <title lang="he">הנקמה שלי - פרק 104 (ש.ח.)</title>
     <desc lang="he">חיימה קובע עם רואנו הסדר תשלומים למונטס. בלנקה זועמת על אביה ורוצה לנסוע עם פרננדו. סוניה דואגת שאנרי יפתה את איסבל בעודה מעכבת את אלחנדרו. מונטס דואג שאלחנדרו יתפוס את איסבל במיטה עם אנרי. כ' עב'.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1304581/COVER/images/1304581_1703440830362.jpg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261217023900 +0000" stop="20261217031200 +0000" channel="tm193">
-    <title lang="he">קליפ טיים 2 (ש.ח.)</title>
-    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב. כ' עב'.</desc>
-    <icon src="https://r-scale-af.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/1107095COVER/images/1107095COVER_1679198443659?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261217031200 +0000" stop="20261217035800 +0000" channel="tm193">
     <title lang="he">פארה - פרק 62 (ש.ח.)</title>
@@ -170180,16 +170097,6 @@
     <title lang="he">חדש! סוד הגשר 16 - פרק 982</title>
     <desc lang="he">מריה מתעמתת עם פרנסיסקה בנוגע לגורלו של גונסאלו. אורורה מתקדמת בתרגילים בעזרת קונראדו. דולורס מעוררת סערה עם משקפיה הכהים. כ' עב'. ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI94622.jpg" />
-  </programme>
-  <programme start="20261217021100 +0000" stop="20261217031300 +0000" channel="tm199">
-    <title lang="he">חדש! כבודו: יוון</title>
-    <sub-title lang="he">פרק 19(ש.ח)</sub-title>
-    <desc lang="he">קלליה מאתרת את הרכב המעורב בתאונת פגע וברח ונקלעת למלכודת. ורה מזהירה את אלקיס מפני ההשלכות ההרסניות של הרומן הסודי שלו עם אנה. פטרוס מסכם עם נונדאס את תוכנית הכיסוי החדשה.</desc>
-    <category lang="he">סדרה</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/385991b378d24e17b3a41ddad37c1880/version/0" />
-    <rating system="IL">
-      <value>14</value>
-    </rating>
   </programme>
   <programme start="20261217031300 +0000" stop="20261217040700 +0000" channel="tm199">
     <title lang="he">חדש! הסולטן</title>
@@ -179382,11 +179289,6 @@
     <desc lang="he">יחידת החילוץ מנסה לעצור רובוט שיצא משליטה והתחיל לנקות הכל מפרץ ההרפתקאות. / יחידת החילוץ מתמודדת עם סופת עוגות ענקית שזורעת הרס במפרץ ההרפתקאות. מדובב.  ש.ח.</desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI37281.JPG" />
   </programme>
-  <programme start="20261217024800 +0000" stop="20261217031100 +0000" channel="tm205">
-    <title lang="he">בדרכים 1 - קליפים (ש.ח.)</title>
-    <desc lang="he">בדרכים 1 - קליפים כ' עב'.</desc>
-    <icon src="https://r-scale-43.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/1270468COVER/images/1270468COVER_1683033487491?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
   <programme start="20261217031100 +0000" stop="20261217035200 +0000" channel="tm205">
     <title lang="he">קליפים - חיות 2 (ש.ח.)</title>
     <desc lang="he">קליפים - חיות 2 כ' עב'.</desc>
@@ -182371,11 +182273,6 @@
     <title lang="he">התיאטרון שלנו - 12. אדון חלום (ש.ח.)</title>
     <desc lang="he">בלילה, כשהילדים ישנים, מתעוררים הבובות והצעצועים. הם מתמודדים עם פחדים, משחקים זה עם זה, ומשתפים אחד את השני בסודותיהם הכמוסים.</desc>
     <icon src="https://d1zqtf09wb8nt5.cloudfront.net/scale/oil/freetv/upload/programme/1055363/COVER/images/1055363_1763370018201.jpeg?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
-  </programme>
-  <programme start="20261217030500 +0000" stop="20261217031200 +0000" channel="tm206">
-    <title lang="he">פיפ ופוזי - 35. תחרות הריקודים</title>
-    <desc lang="he">פיפ מכריז על תחרות ריקודים וממנה את זאק להיות השופט. הוא מתאכזב מאוד ברגע שבו הוא מגלה שהוא לא המנצח בתחרות.</desc>
-    <icon src="https://r-scale-05.dcs.redcdn.pl/scale/o2/portal/local/upload/programme/1166267COVER/images/1166267COVER_1681823198368?dsth=177&amp;dstw=315&amp;srcmode=0&amp;srcx=0&amp;srcy=0&amp;quality=65&amp;type=1&amp;srcw=1/1&amp;srch=1/1" />
   </programme>
   <programme start="20261217031200 +0000" stop="20261217033500 +0000" channel="tm206">
     <title lang="he">טרו וממלכת הקשת - 4. חתול-קראטה</title>
@@ -199108,13 +199005,6 @@
     <title lang="he">המכשפים מווייברלי פלייס עונה 2 - פרק 46</title>
     <desc lang="he">מכשפים נגד ערפדים:דייט חלומי-אלכס נכנסת לחלומות של דין ושם יש לה דייטים מושלמים אתו, אבל כשהוא מופיע באמת, היא מאוכזבת ממנו ורוצה להיפרד. ג'סטין משקר לג'ולייט ואומר לה שלא מרשים לו לצאת איתה ועם משפחתה לחופשה. ש.ח. </desc>
     <icon src="https://fykswkmjb.filerobot.com/extch/SI53542.JPG" />
-  </programme>
-  <programme start="20261217025500 +0000" stop="20261217031100 +0000" channel="tm212">
-    <title lang="he">ערפדינה</title>
-    <sub-title lang="he">16. תראו מי שמפחד!(ש.ח)</sub-title>
-    <desc lang="he">תראו מי שמפחד!: ערפי ובני המשפחה נבהלים מחגיגות יום השנה של העיר; ארנבי אבק: דמי מנסה כישוף זירוז כדי לסיים את עבודות הניקיון בצימר מהר יותר.</desc>
-    <category lang="he">ילדים</category>
-    <icon src="https://images.frp1.ott.kaltura.com/Service.svc/GetImage/p/3197/entry_id/886fb7e411d344c9970d25db56199cb4/version/0" />
   </programme>
   <programme start="20261217031100 +0000" stop="20261217033500 +0000" channel="tm212">
     <title lang="he">מיקי מאוס: כיף של בית</title>
