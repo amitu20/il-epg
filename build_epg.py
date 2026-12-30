@@ -452,6 +452,12 @@ def main():
                 if m:
                     add(sname, pool[m[0]])
 
+        # When the channel's preferred (first-aliased) source is unreachable in this run, what it
+        # published last time outranks the lower-quality sources, which then only fill and extend.
+        al = aliases.get(name) or aliases.get(base) or []
+        if al and cands and cands[0][0] != al[0][0]:
+            cands.sort(key=lambda c: c[0] != "prev")
+
         merged, used = merge(cands)
         if not merged:
             missing.append(name)
