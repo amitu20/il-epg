@@ -2,6 +2,7 @@
 """Build from this Mac without resetting or modifying the working checkout."""
 import fcntl
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -10,10 +11,21 @@ import time
 
 STATE = Path.home() / 'Library/Application Support/il-epg'
 FILES = ['epg.xml', 'epg.xml.gz', 'coverage.json']
+OWNER = 'amitu20'
 
 
 def run(*args, cwd=None, timeout=180):
     return subprocess.run(args, cwd=cwd, check=True, timeout=timeout)
+
+
+def push(folder):
+    """Push as the repository owner, whichever gh account happens to be active."""
+    token = subprocess.run(['gh', 'auth', 'token', '--user', OWNER], check=True, timeout=30,
+                           capture_output=True, text=True).stdout.strip()
+    helper = f'!f() {{ echo username={OWNER}; echo "password=$EPG_PUSH_TOKEN"; }}; f'
+    key = 'credential.https://github.com.helper'
+    subprocess.run(['git', '-c', f'{key}=', '-c', f'{key}={helper}', 'push', 'origin', 'HEAD:main'],
+                   cwd=folder, check=True, timeout=180, env={**os.environ, 'EPG_PUSH_TOKEN': token})
 
 
 def main():
@@ -41,7 +53,7 @@ def main():
             if subprocess.run(['git', 'diff', '--cached', '--quiet'], cwd=folder).returncode:
                 run('git', 'commit', '-m', 'Update EPG (from Mac)', cwd=folder)
                 # Do not force-push or resolve concurrent publication conflicts silently.
-                run('git', 'push', 'origin', 'HEAD:main', cwd=folder)
+                push(folder)
             stamp.write_text(json.dumps(summary))
             print('Guide published and validated.', flush=True)
 
