@@ -4,6 +4,7 @@
 Sources (fetched directly, no external grabber needed):
   freetv  - web.freetv.tv API      (Hebrew, ~7+ days ahead)
   yes     - svc.yes.co.il API      (Hebrew, ~7 days ahead)
+  hot     - www.hot.net.il API     (Hebrew, ~3 days ahead, HOT-only channels)
   il1     - epgshare01 IL1 guide   (Hebrew, ~1.5 days ahead)
   x       - iptvx.one              (English, for HOT cinema etc.)
   prev    - the previously published epg.xml (keeps the guide filled if a
@@ -26,10 +27,12 @@ IPTVX_URL = "https://iptvx.one/EPG"
 IL1_URL = "https://epgshare01.online/epgshare01/epg_ripper_IL1.xml.gz"
 FREETV_API = "https://web.freetv.tv/api/products"
 YES_API = "https://svc.yes.co.il/api/content/broadcast-schedule"
+HOT_SITE = "https://www.hot.net.il"
+HOT_API = HOT_SITE + "/HotCmsApiFront/api/ProgramsSchedual"
 UA = "Mozilla/5.0 (Linux; Linux x86_64) AppleWebKit/600.3 (KHTML, like Gecko) Chrome/48.0.2544.291 Safari/600"
 DAYS_AHEAD = 7            # how many days to fetch from the API sources
 KEEP_PAST_HOURS = 12      # keep programmes that ended up to this long ago
-SOURCE_PRIORITY = ["freetv", "yes", "il1", "x", "prev"]
+SOURCE_PRIORITY = ["freetv", "yes", "hot", "il1", "x", "prev"]
 OVERLAP_TOLERANCE = timedelta(minutes=3)
 NOW = datetime.now(timezone.utc)
 IL_TZ = timezone(timedelta(hours=2))
@@ -239,6 +242,79 @@ def load_yes(channels, aliases):
     return chans, dedupe(progs)
 
 
+def load_hot(channels, aliases):
+    """HOT's own guide: two requests return every channel for the days HOT publishes."""
+    import ssl
+    from http.cookiejar import CookieJar
+    from urllib.request import HTTPCookieProcessor, HTTPSHandler, build_opener
+    try:
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo("Asia/Jerusalem")
+    except Exception:  # noqa: BLE001
+        tz = IL_TZ
+    ctx = ssl.create_default_context()
+    try:  # the site's root CA is missing from some system stores (e.g. python.org builds on macOS)
+        import certifi
+        ctx.load_verify_locations(certifi.where())
+    except Exception:  # noqa: BLE001
+        pass
+    opener = build_opener(HTTPCookieProcessor(CookieJar()), HTTPSHandler(context=ctx))
+    hdrs = {"user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
+                          "Chrome/131.0 Safari/537.36",
+            "accept-language": "he-IL", "referer": f"{HOT_SITE}/heb/tv/tvguide/"}
+
+    def call(url, body=None):
+        h = dict(hdrs)
+        if body is not None:
+            h.update({"accept": "application/json, text/plain, */*", "content-type": "application/json"})
+        err = None
+        for i in range(2):
+            try:
+                with opener.open(Request(url, data=body, headers=h), timeout=90) as r:
+                    return r.read()
+            except Exception as e:  # noqa: BLE001
+                err = e
+                time.sleep(3 * (i + 1))
+        log(f"GET failed {url}: {err}")
+        return None
+
+    if call(f"{HOT_SITE}/heb/tv/tvguide/") is None:  # the API only answers a session that loaded the page
+        return {}, {}
+    try:
+        data = json.loads(call(f"{HOT_API}/GetChannelsSchedual", b"") or b"{}").get("data") or {}
+    except ValueError:
+        data = {}
+    chans = {}
+    for c in data.get("channelDetails") or []:
+        if c.get("channelID") and c.get("channelTitleHe"):
+            chans.setdefault(str(c["channelID"]), re.sub(r"\s+", " ", c["channelTitleHe"]).strip())
+    chans = {cid: n for cid, n in chans.items() if cid in wanted_ids("hot", chans, channels, aliases)}
+    if not chans:
+        return {}, {}
+    today = NOW.astimezone(tz)
+    body = {"ProgramsStartDateTime": f"{today:%Y/%m/%d} 00:00:00",
+            "ProgramsEndDateTime": f"{today + timedelta(days=DAYS_AHEAD):%Y/%m/%d} 23:59:59"}
+    try:
+        data = json.loads(call(f"{HOT_API}/GetProgramsSchedual", json.dumps(body).encode()) or b"{}").get("data") or {}
+    except ValueError:
+        data = {}
+    progs = {}
+    for it in data.get("programsDetails") or []:
+        cid = str(it.get("channelID"))
+        if cid not in chans or not (it.get("programTitle") or "").strip():
+            continue
+        try:
+            start = datetime.strptime(it["programStartTime"], "%Y/%m/%d %H:%M:%S").replace(tzinfo=tz)
+            stop = datetime.strptime(it["programEndTime"], "%Y/%m/%d %H:%M:%S").replace(tzinfo=tz)
+        except (KeyError, ValueError):
+            continue
+        if stop <= start:
+            continue
+        progs.setdefault(cid, []).append(make_prog(start.astimezone(timezone.utc), stop.astimezone(timezone.utc),
+                                                   it["programTitle"].strip(), (it.get("synopsis") or "").strip() or None))
+    return chans, dedupe(progs)
+
+
 def load_prev():
     """Previously published guide, keyed by display name (future programmes only)."""
     path = HERE / "epg.xml"
@@ -320,6 +396,7 @@ def main():
     src = {}
     with ThreadPoolExecutor(4) as ex:
         futs = {"freetv": ex.submit(load_freetv, channels, aliases), "yes": ex.submit(load_yes, channels, aliases),
+                "hot": ex.submit(load_hot, channels, aliases),
                 "il1": ex.submit(load_il1), "x": ex.submit(load_iptvx, xids)}
         for k, f in futs.items():
             try:
@@ -365,6 +442,8 @@ def main():
             pool = pools[sname]
             if sname == "prev":
                 add("prev", name if name in src["prev"][1] else None)
+                continue
+            if any(s == sname for s, _ in seen):  # an explicit alias already chose this source's channel
                 continue
             if n in pool:
                 add(sname, pool[n])

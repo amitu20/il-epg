@@ -62,7 +62,10 @@
   "il1:E!"
  ],
  "Zoom - זום": "yes:ZOOM",
- "GTV - ערוץ ישראלי גאורגי": "yes:GTV",
+ "GTV - ערוץ ישראלי גאורגי": [
+  "yes:GTV",
+  "hot:GTV"
+ ],
  "IETV  ערוץ הישראלי-אתיופי": "yes:IETV",
  "!הופ": "yes:HOP",
  "ערוץ רשת 13 - מונגש": [
@@ -156,11 +159,26 @@
   "yes:Humor Channel",
   "il1:ערוץ ההומור"
  ],
- "HOT Cinema 1": "x:hot-cinema-1-il",
- "HOT Cinema 2": "x:hot-cinema-2-il",
- "HOT Cinema 3": "x:hot-cinema-3-il",
- "HOT Cinema 4": "x:hot-cinema-4-il",
- "HOT Zone": "x:hot-zone-il",
+ "HOT Cinema 1": [
+  "hot:HOT cinema 1",
+  "x:hot-cinema-1-il"
+ ],
+ "HOT Cinema 2": [
+  "hot:HOT cinema 2",
+  "x:hot-cinema-2-il"
+ ],
+ "HOT Cinema 3": [
+  "hot:HOT cinema 3",
+  "x:hot-cinema-3-il"
+ ],
+ "HOT Cinema 4": [
+  "hot:HOT cinema 4",
+  "x:hot-cinema-4-il"
+ ],
+ "HOT Zone": [
+  "hot:HOT Zone",
+  "x:hot-zone-il"
+ ],
  "NBA TV": "x:nba-tv-us",
  "ABC News": "x:abc-news-live-us",
  "ערוץ עכשיו 14 - מונגש": [
@@ -479,6 +497,16 @@
   "yes:FRANCE 24"
  ],
  "HOT Cinema 5": [
+  "hot:Cinema 5 - קולנוע בלתי נשכח",
   "x:hot-cinema-5-il"
+ ],
+ "HOT Comedy Central": [
+  "hot:HOT COMEDY"
+ ],
+ "HOT Cinema Family": [
+  "hot:HOT Family"
+ ],
+ "הוט בידור ישראלי": [
+  "hot:HOT בידור"
  ]
 }

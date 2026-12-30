@@ -35,6 +35,7 @@ Guide URL (use this in TiviMate / the Xiaomi box):
 |---|---|---|
 | `freetv` | web.freetv.tv API (Hebrew, with descriptions and images) | ~7 days |
 | `yes` | svc.yes.co.il API (Hebrew) | ~7 days |
+| `hot` | www.hot.net.il guide API (Hebrew, HOT-only channels; two requests per build) | ~3 days |
 | `il1` | epgshare01 IL1 guide | ~1.5 days |
 | `x` | iptvx.one (HOT cinema etc.) | ~2 days |
 | `prev` | the previously published `epg.xml` | fallback only |
