@@ -210,7 +210,8 @@ def load_yes(channels, aliases):
     chans = {}
     for i in data.get("items", []):
         if i.get("channelId") and i.get("title"):
-            chans.setdefault(i["channelId"], i["title"].strip())
+            # yes intermittently appends a provider tag such as " [Dori Media]" to titles
+            chans.setdefault(i["channelId"], re.sub(r"\s*\[[^\]]*\]\s*$", "", i["title"]).strip())
     chans = {cid: n for cid, n in chans.items() if cid in wanted_ids("yes", chans, channels, aliases)}
     today = NOW.astimezone(IL_TZ).date()
     jobs = [(cid, f"{YES_API}/channels/{cid}?date={(today + timedelta(days=d)):%Y-%m-%d}&ignorePastItems=false")
